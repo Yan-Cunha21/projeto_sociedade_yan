@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="../imagens/icone_logo.png" type="image/x-icon">
+    <link rel="stylesheet" href="../assets/css/contact.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@700&display=swap" rel="stylesheet">
+    <title>Contato - Salgados da Alessandra</title>
+</head>
+<body>
+    <header>
+        <picture>
+            <source media="(max-width:350px)" srcset="imagens/icone_logo_p.png" type="image/png">
+            <source media="(max-width:750px)" srcset="../imagens/icone_logo_m.png" type="image/png">
+            <source media="(max-width:1050px)" srcset="../imagens/icone_logo_g.png" type="image/png">
+            <a href="../index.html">
+                <img src="../imagens/icone_logo.png" alt="logo">
+            </a>
+        </picture>
+
+        <nav>
+            <ul>
+                <li><a href="../index.html">HOME</a></li>
+                <li><a href="../menu/menu.html">CARDÁPIO</a></li>
+                <li><a href="contact.html" class="active">CONTATO</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="contato-main">
+        <section class="hero-contato">
+            <h1>Contato</h1>
+            <p>Entre em contato conosco e faça o seu pedido, tire dúvidas, faça sua crítica, elogio ou sugestão. Queremos te ouvir e este campo é destinado a você! Veja também nosso endereço e nos faça uma visita. Será um prazer recebê-lo!</p>
+        </section>
+
+        <section class="contact-content">
+            <div class="background-logo">
+                <picture>
+                    <source media="(max-width:350px)" srcset="../imagens/icone_logo_p.png" type="image/png">
+                    <source media="(max-width:750px)" srcset="../imagens/icone_logo_m.png" type="image/png">
+                    <source media="(max-width:1050px)" srcset="../imagens/icone_logo_g.png" type="image/png">
+                    <img src="../imagens/icone_logo.png" alt="logo background">
+                </picture>
+            </div>
+
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <div class="info-section">
+                        <h2>Fale Conosco</h2>
+                        <div class="info-item">
+                            <p class="info-label">telefone:</p>
+                            <p class="info-value">(22) 99979 - 1918</p>
+                        </div>
+                        <div class="info-item">
+                            <p class="info-label">atendimento via Whatsapp:</p>
+                            <p class="info-value">(22) 99979 - 1918</p>
+                        </div>
+                    </div>
+
+                    <div class="info-section">
+                        <h2>Endereço e horário de funcionamento</h2>
+                        <div class="info-item">
+                            <p class="info-text">Via avenida Geremias número 152 travessa com a Olavo Saldanha - Farol de São Tomé (ao lado do hamburgueria BBQ)</p>
+                        </div>
+                        <div class="info-item">
+                            <p class="info-text">Atendimento de quinta à domingos das 18h às 01h</p>
+                        </div>
+                        <div class="info-item">
+                            <p class="info-text">Entregas são feitas de quinta ao domingo das 18h às 1h</p>
+                        </div>
+                        <div class="info-item">
+                            <p class="info-text">Encomendas de segunda à segunda das 10h às 21h</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-form-wrapper">
+                    <h2>Nos envie uma mensagem</h2>
+                    <form id="contactForm" class="contact-form">
+                        <input type="text" id="name" name="name" placeholder="nome" required>
+                        <input type="email" id="email" name="email" placeholder="email" required>
+                        <textarea id="message" name="message" placeholder="mensagem" rows="5" required></textarea>
+                        <button type="submit" class="btn-send">enviar</button>
+                    </form>
+                </div>
+            </div>
+
+            <section class="map-section">
+                <h2>maps do google</h2>
+                <div class="map-container">
+                    <div style="width: 100%">
+                        <iframe width="100%" height="600" frameborder="0" scrolling="no" marginheight="0" marginwidth="0" src="https://maps.google.com/maps?width=100%25&amp;height=600&amp;hl=en&amp;q=-22.03930583292321,%20-41.04333929941324+(Salgados%20da%20Alessandra)&amp;t=&amp;z=14&amp;ie=UTF8&amp;iwloc=B&amp;output=embed"><a href="https://www.mapsdirections.info/de/evolkerung-auf-einer-karte-berechnen/">Bevölkerungskarte Deutschland</a>
+                        </iframe>
+                    </div>
+                </div>
+            </section>
+        </section>
+    </main>
+
+    <footer>
+        <p>Salgados da Alessandra - 2026. Todos os direitos reservados</p>
+    </footer>
+
+    <script src="../assets/js/contact.js"></script>
+</body>
+</html>

@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="../imagens/icone_logo.png" type="image/x-icon">
+    <link rel="stylesheet" href="../assets/css/menu.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@700&display=swap" rel="stylesheet">
+    <title>Cardápio - Salgados da Alessandra</title>
+</head>
+<body>
+    <header>
+        <picture>
+            <source media="(max-width:350px)" srcset="../imagens/icone_logo_p.png" type="image/png">
+            <source media="(max-width:750px)" srcset="../imagens/icone_logo_m.png" type="image/png">
+            <source media="(max-width:1050px)" srcset="../imagens/icone_logo_g.png" type="image/png">
+            <a href="../index.html">
+                <img src="../imagens/icone_logo.png" alt="logo">
+            </a>
+        </picture>
+
+        <nav>
+            <ul>
+                <li><a href="../index.html">HOME</a></li>
+                <li><a href="menu.html" class="active">CARDÁPIO</a>
+                </li>
+                <li><a href="../contato/contact.html">CONTATO</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="cardapio-main">
+        <div class="background-logo">
+            <picture>
+                <source media="(max-width:350px)" srcset="../imagens/icone_logo_p.png" type="image/png">
+                <source media="(max-width:750px)" srcset="../imagens/icone_logo_m.png" type="image/png">
+                <source media="(max-width:1050px)" srcset="../imagens/icone_logo_g.png" type="image/png">
+                <img src="../imagens/icone_logo.png" alt="logo background">
+            </picture> 
+        </div>
+        <section class="menu-items">
+            <div class="menu-item">
+                <div class="item-image">
+                    <picture>
+                        <source media="(max-width:350px)" srcset="../imagens/frango_p.png" type="image/png">
+                        <source media="(max-width:750px)" srcset="../imagens/frango_m.png" type="image/png">
+                        <source media="(max-width:1050px)" srcset="../imagens/frango_g.png" type="image/png">
+                        <img src="../imagens/frango.png" alt="Coxinha">
+                    </picture>
+                </div>
+                <div class="item-info">
+                    <h3 class="item-name">coxinha de frango</h3>
+                    <p class="item-price">R$ 5,00</p>
+                </div>
+                <div class="item-controls">
+                    <button class="btn-remove" data-name="Coxinha">-</button>
+                    <span class="item-quantity" data-name="Coxinha">0</span>
+                    <button class="btn-add" data-name="Coxinha" data-price="5.00">+</button>
+                </div>
+            </div>
+
+            <div class="menu-item">
+                <div class="item-image">
+                    <picture>
+                        <source media="(max-width:350px)" srcset="../imagens/queijo_p.png" type="image/png">
+                        <source media="(max-width:750px)" srcset="../imagens/queijo_m.png" type="image/png">
+                        <source media="(max-width:1050px)" srcset="../imagens/queijo_g.png" type="image/png">
+                        <img src="../imagens/queijo.png" alt="Queijo">
+                    </picture>
+                </div>
+                <div class="item-info">
+                    <h3 class="item-name">Risole de Queijo com Presunto</h3>
+                    <p class="item-price">R$ 5,00</p>
+                </div>
+                <div class="item-controls">
+                    <button class="btn-remove" data-name="Risole de queijo com Presunto">-</button>
+                    <span class="item-quantity" data-name="Risole de queijo com Presunto">0</span>
+                    <button class="btn-add" data-name="Risole de queijo com Presunto" data-price="5.00">+</button>
+                </div>
+            </div>
+
+            <div class="menu-item">
+                <div class="item-image">
+                    <picture>
+                        <source media="(max-width:350px)" srcset="../imagens/carne_p.png" type="image/png">
+                        <source media="(max-width:750px)" srcset="../imagens/carne_m.png" type="image/png">
+                        <source media="(max-width:1050px)" srcset="../imagens/carne_g.png" type="image/png">
+                        <img src="../imagens/carne.png" alt="Aipim">
+                    </picture>
+                </div>
+                <div class="item-info">
+                    <h3 class="item-name">Bolinho de Aipim</h3>
+                    <p class="item-price">R$ 5,00</p>
+                </div>
+                <div class="item-controls">
+                    <button class="btn-remove" data-name="Bolinho de Aipim">-</button>
+                    <span class="item-quantity" data-name="Bolinho de Aipim">0</span>
+                    <button class="btn-add" data-name="Bolinho de Aipim" data-price="5.00">+</button>
+                </div>
+            </div>
+
+            <div class="menu-item">
+                <div class="item-image">
+                    <picture>
+                        <source media="(max-width:350px)" srcset="../imagens/seca_p.png" type="image/png">
+                        <source media="(max-width:750px)" srcset="../imagens/seca_m.png" type="image/png">
+                        <source media="(max-width:1050px)" srcset="../imagens/seca_g.png" type="image/png">
+                        <img src="../imagens/unnamed (1).png" alt="Carne Seca">
+                    </picture>
+                </div>
+                <div class="item-info">
+                    <h3 class="item-name">Bolinho de Aimpim com carne seca</h3>
+                    <p class="item-price">R$ 5,00</p>
+                </div>
+                <div class="item-controls">
+                    <button class="btn-remove" data-name="Bolinho de Aimpim com carne seca">-</button>
+                    <span class="item-quantity" data-name="Bolinho de Aimpim com carne seca">0</span>
+                    <button class="btn-add" data-name="Bolinho de Aimpim com carne seca" data-price="5.00">+</button>
+                </div>
+            </div>
+
+            <div class="menu-item">
+                <div class="item-image">
+                    <picture>
+                        <source media="(max-width:350px)" srcset="../imagens/kibe_p.png" type="image/png">
+                        <source media="(max-width:750px)" srcset="../imagens/kibe_m.png" type="image/png">
+                        <source media="(max-width:1050px)" srcset="../imagens/kibe_g.png" type="image/png">
+                        <img src="../imagens/kibe.png" alt="Kibe">
+                    </picture>
+                </div>
+                <div class="item-info">
+                    <h3 class="item-name">Kibe</h3>
+                    <p class="item-price">R$ 5,00</p>
+                </div>
+                <div class="item-controls">
+                    <button class="btn-remove" data-name="Kibe">-</button>
+                    <span class="item-quantity" data-name="Kibe">0</span>
+                    <button class="btn-add" data-name="Kibe" data-price="5.00">+</button>
+                </div>
+            </div>
+
+            <div class="menu-item">
+                <div class="item-image">
+                    <picture>
+                        <source media="(max-width:350px)" srcset="../imagens/risole_p.png" type="image/png">
+                        <source media="(max-width:750px)" srcset="../imagens/risole_m.png" type="image/png">
+                        <source media="(max-width:1050px)" srcset="../imagens/risole_g.png" type="image/png">
+                        <img src="../imagens/risole.png" alt="Carne Moída">
+                    </picture>
+                </div>
+                <div class="item-info">
+                    <h3 class="item-name">Risole de carne moida</h3>
+                    <p class="item-price">R$ 5,00</p>
+                </div>
+                <div class="item-controls">
+                    <button class="btn-remove" data-name="Risole de carne moida">-</button>
+                    <span class="item-quantity" data-name="Risole de carne moida">0</span>
+                    <button class="btn-add" data-name="Risole de carne moida" data-price="5.00">+</button>
+                </div>
+            </div>
+
+            <div class="menu-item">
+                <div class="item-image">
+                    <picture>
+                        <source media="(max-width:350px)" srcset="../imagens/docinhos_p.png" type="image/png">
+                        <source media="(max-width:750px)" srcset="../imagens/docinhos_m.png" type="image/png">
+                        <source media="(max-width:1050px)" srcset="../imagens/docinhos_g.png" type="image/png">
+                        <img src="../imagens/docinhos.png" alt="Docinhos">
+                    </picture>
+                </div>
+                <div class="item-info">
+                    <h3 class="item-name">Docinho</h3>
+                    <p class="item-price">R$ 5,00</p>
+                </div>
+                <div class="item-controls">
+                    <button class="btn-remove" data-name="Docinho">-</button>
+                    <span class="item-quantity" data-name="Docinho">0</span>
+                    <button class="btn-add" data-name="Docinho" data-price="5.00">+</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="order-details">
+            <div class="details-header">
+                <h2>Detalhes do pedido</h2>
+            </div>
+            <div class="details-content" id="orderContent">
+                <p class="empty-cart">Seu carrinho está vazio</p>
+            </div>
+            <div class="order-total">
+                <p>Total: <span id="totalPrice">R$ 0,00</span></p>
+            </div>
+        </section>
+
+        <div class="finalize-section">
+            <button class="btn-finalize" id="btnFinalize">Finalizar o pedido</button>
+        </div>
+    </main>
+
+    <footer>
+        <p>Salgados da Alessandra - 2026. Todos os direitos reservados</p>
+    </footer>
+
+    <script src="../assets/js/menu.js"></script>
+</body>
+</html>
